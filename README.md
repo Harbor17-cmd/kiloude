@@ -38,7 +38,7 @@ It adds to the game. Lumiose and the main story stay as they are.
 4. In **Setup**, choose where you play and pick your folders. Wait until every line says **Looks good**.
 5. Click **Install**. It downloads about 120 MB and builds everything, which takes about 15 to 45 minutes, depending on your PC and drive.
 
-**Volo (optional):** get his two zips from the Yehoverse Discord, then click **Add Volo** in the program. It takes a minute or two.
+**Volo (optional):** get his two zips from the Yehoverse Discord. If they're in your Downloads folder or next to `Kiloude.exe`, the **Volo files** line in **Setup** finds them by itself. If not, choose the zips or the folder you extracted them to. He's installed together with Kiloude, or click **Add Volo** if Kiloude is already installed.
 
 Then go to the north end of **Rouge Street** in Lumiose, walk into the station and talk to **Mable**.
 
