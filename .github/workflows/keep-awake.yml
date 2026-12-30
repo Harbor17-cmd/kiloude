@@ -1,0 +1,13 @@
+# Asks the update server whether it is up. Free servers are paused after a quiet week, so this runs a few times a day.
+name: keep the update server awake
+on:
+  schedule:
+    - cron: "17 3,9,15,21 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl --fail --silent --show-error --max-time 30 --retry 4 --retry-delay 20 --retry-all-errors "https://ltaztaaivhhcrtgndtxz.supabase.co/functions/v1/kiloude/health" | grep '"state":"up"'
