@@ -6,7 +6,7 @@ Kiloude City from Pokémon X and Y, rebuilt as a place you can visit in **Pokém
 
 Made by **[YEHO](https://www.youtube.com/@officialyeho)**. Watch [how it was built](https://www.youtube.com/watch?v=dfU3cP0e_Kc).
 
-**[Download Kiloude.exe](https://github.com/Harbor17-cmd/kiloude/releases/latest/download/Kiloude.exe)** (Windows 10 or 11)
+**[Download Kiloude.exe](https://github.com/Harbor17-cmd/kiloude/releases/latest/download/Kiloude.exe)** (Windows 10 or 11). It's one program: it sets up the game, installs Kiloude and starts it. You don't need a separate recomp or launcher.
 
 This is a **beta** for bug testing. Back up your save first.
 
@@ -24,11 +24,11 @@ It adds to the game. Lumiose and the main story stay as they are.
 
 | | |
 |---|---|
-| **To play** | ZA Recomp (tested), Ryujinx 1.4.18 or newer (not tested yet), or a modded Switch that already runs Z-A on an up to date Atmosphère (not tested yet) |
-| **Legends: Z-A** | version 2.0.2, main story finished |
+| **To play** | A Windows PC (tested). Everything that runs the game is in the program. Or Ryujinx 1.4.18 or newer (not tested yet), or a modded Switch that already runs Z-A on an up to date Atmosphère (not tested yet) |
+| **Legends: Z-A** | your own copy, version 2.0.2, ExeFS and RomFS extracted, main story finished |
 | **Scarlet or Violet** | your own copy, latest update, RomFS extracted |
 | **Sword or Shield** | your own copy, latest update, RomFS extracted |
-| **Space** | about 7 GB for Kiloude (about 5 GB on a Switch's SD card), plus the extracted games while you install |
+| **Space** | about 20 GB on a PC (about 7 GB for Ryujinx, about 5 GB on a Switch's SD card), plus the extracted games while you install |
 
 **There are no game files in this download.** The program builds Kiloude on your PC, out of the games you own. If one of them is missing, it stops and tells you. I can't help with getting games, updates, keys or firmware.
 
@@ -49,11 +49,15 @@ Original video: https://www.youtube.com/watch?v=dfU3cP0e_Kc
 ## Install
 
 1. Back up your save.
-2. Extract the RomFS of your games. In Ryujinx: right-click the game, **Manage Updates**, pick the newest update. Then right-click, **Extract Data**, **RomFS**, and a new empty folder. If you play ZA Recomp, Z-A is already there and you only need the other two.
+2. Extract your games. In Ryujinx: right-click the game, **Manage Updates**, pick the newest update. Then right-click, **Extract Data**. For Scarlet or Violet and Sword or Shield you need **RomFS**, each in its own empty folder. For Legends: Z-A, make a folder with two folders in it, `exefs` and `romfs`, and extract **ExeFS** into the first and **RomFS** into the second. (To play on Ryujinx or a Switch, Z-A only needs RomFS.)
 3. Put `Kiloude.exe` in its own new folder and open it. Windows may say it doesn't know the program: **More info**, then **Run anyway**.
-4. In **Setup**, choose where you play and pick your folders. Wait until every line says **Looks good**.
+4. In **Setup**, pick your folders. If you play on Ryujinx or a Switch, choose that at the top first. Wait until every line says **Looks good**.
 5. Click **Install** and sign in with Discord. You need to be in the [Yehoverse Discord](https://discord.gg/qrpV8UEfTd), it's free, and you only sign in once.
-6. The program does the rest. It downloads about 120 MB and builds everything, which takes about 15 to 45 minutes, depending on your PC and drive.
+6. The program does the rest. It sets up Z-A, downloads about 120 MB and builds everything. Plan about an hour, more on a slow PC or drive.
+
+**Played with ZA Recomp before?** In **Setup**, click **Move my ZA Recomp game in** and choose its folder. Your game, save and mods move into Kiloude, and your save is backed up first. That's also the way to bring the Mega Dimension DLC along, because extracted folders don't include it.
+
+**Already have Kiloude 1.1.0 or older?** Open it, click **Update**, then **Continue**.
 
 **Volo (optional):** get his two zips from the Yehoverse Discord. If they're in your Downloads folder or next to `Kiloude.exe`, the **Volo files** line in **Setup** finds them by itself. If not, choose the zips or the folder you extracted them to. He's installed together with Kiloude, or click **Add Volo** if Kiloude is already installed.
 
@@ -91,6 +95,10 @@ To have your data deleted, sign out under **Updates** and ask me on the Discord.
 ## Help and bugs
 
 Ask and report on the [Yehoverse Discord](https://discord.gg/qrpV8UEfTd).
+
+## Credits
+
+The part that runs the game is a changed version of [ZA Recomp](https://github.com/Hexveil404/PokeZ-ARecomp) 0.1.30 by Hexveil404, which is based on LAS Recomp by Peiikai (MIT licence). Problems with Kiloude belong in the Yehoverse Discord, not with them. All licence texts are in the folder `game` next to the program once it has been opened.
 
 ## Legal
 
